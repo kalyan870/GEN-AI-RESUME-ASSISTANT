@@ -4,6 +4,12 @@
 
 <p align="center"><strong>A generative-AI resume-writing concept for improving clarity, tailoring content to a role, and surfacing skills to consider.</strong></p>
 
+## Live preview
+
+![Live screenshot of GenAI Resume Assistant](docs/screenshots/live-preview.png)
+
+[Open the live app →](https://resume-assistant-seven.vercel.app/)
+
 ## Demo
 
 The repository notes list [the hosted resume assistant](https://resume-assistant-seven.vercel.app/). Hosting status may change.
