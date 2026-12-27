@@ -1,5 +1,13 @@
 # GenAI Resume Assistant
 
+<!-- live-demo:start -->
+[![Live Demo](https://img.shields.io/badge/LIVE_DEMO-Open_App-087F6D?style=for-the-badge)](https://resume-assistant-seven.vercel.app/)
+
+🌐 **Live App:** [https://resume-assistant-seven.vercel.app/](https://resume-assistant-seven.vercel.app/)
+
+<!-- live-demo:end -->
+
+
 [![GitHub repository](https://img.shields.io/badge/GitHub-kalyan870%2FGEN-AI-RESUME-ASSISTANT-181717?style=flat-square&logo=github)](https://github.com/kalyan870/GEN-AI-RESUME-ASSISTANT) [![Hosted preview](https://img.shields.io/badge/Hosted%20preview-Open-2ea44f?style=flat-square)](https://resume-assistant-seven.vercel.app/)
 
 <p align="center"><strong>A generative-AI resume-writing concept for improving clarity, tailoring content to a role, and surfacing skills to consider.</strong></p>
